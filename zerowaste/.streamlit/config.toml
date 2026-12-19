@@ -1,0 +1,27 @@
+[server]
+enableStaticServing = true
+headless = true
+fileWatcherType = "none"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#16A34A"
+backgroundColor = "#F2F5F3"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#13221A"
+font = "Inter"
+baseRadius = "0.75rem"
+borderColor = "#E6ECE8"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter.woff2"
+weight = "100 900"
+style = "normal"
